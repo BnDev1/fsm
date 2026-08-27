@@ -1,0 +1,93 @@
+[
+  {
+    "id": "R-001",
+    "name": "Bloquear Botnets C2 & Malwares (URLhaus)",
+    "direcao": "OUTBOUND",
+    "src": "Dispositivos Móveis (ANY)",
+    "dst": "Servidores C2 Catalogados",
+    "porta": "ANY",
+    "protocolo": "ALL",
+    "acao": "BLOCK",
+    "descricao": "Impede que o dispositivo envie dados ou obedeça comandos de servidores C2.",
+    "ativo": true,
+    "hits": 14210
+  },
+  {
+    "id": "R-002",
+    "name": "Defesa contra Varredura de Portas (Port Scan)",
+    "direcao": "INBOUND",
+    "src": "Rede Local / Wi-Fi Público",
+    "dst": "Aparelho Celular",
+    "porta": "1-65535",
+    "protocolo": "TCP/UDP",
+    "acao": "DROP",
+    "descricao": "Descarta silenciosamente sondagens de atacantes na mesma rede Wi-Fi.",
+    "ativo": true,
+    "hits": 3140
+  },
+  {
+    "id": "R-003",
+    "name": "Bloqueio de Conexões Telnet Inseguras",
+    "direcao": "BOTH",
+    "src": "ANY",
+    "dst": "ANY",
+    "porta": "23",
+    "protocolo": "TCP",
+    "acao": "BLOCK",
+    "descricao": "Impede tráfego não criptografado tanto de saída quanto tentativas de entrada.",
+    "ativo": true,
+    "hits": 580
+  },
+  {
+    "id": "R-004",
+    "name": "Bloqueio de Conexões SSH Entrantes",
+    "direcao": "INBOUND",
+    "src": "ANY",
+    "dst": "Porta Local",
+    "porta": "22",
+    "protocolo": "TCP",
+    "acao": "BLOCK",
+    "descricao": "Impede tentativas de login remoto vindas de agentes externos na rede.",
+    "ativo": true,
+    "hits": 1420
+  },
+  {
+    "id": "R-005",
+    "name": "Bloquear Disparo de E-mail Não Autenticado (SMTP)",
+    "direcao": "OUTBOUND",
+    "src": "Aparelho Celular",
+    "dst": "ANY",
+    "porta": "25",
+    "protocolo": "TCP",
+    "acao": "BLOCK",
+    "descricao": "Impede exfiltração direta de dados corporativos ou disparo de SPAM.",
+    "ativo": true,
+    "hits": 612
+  },
+  {
+    "id": "R-006",
+    "name": "Bloquear Redes Tor & Anonimização",
+    "direcao": "BOTH",
+    "src": "ANY",
+    "dst": "Nós de Entrada/Saída Tor",
+    "porta": "9001, 9050",
+    "protocolo": "TCP",
+    "acao": "BLOCK",
+    "descricao": "Bloqueia comunicação bidirecional com nós de rede Tor e túneis não autorizados.",
+    "ativo": true,
+    "hits": 2840
+  },
+  {
+    "id": "R-007",
+    "name": "Forçar Resolução DNS Seguro (DoH)",
+    "direcao": "OUTBOUND",
+    "src": "Dispositivos Móveis",
+    "dst": "1.1.1.1, 8.8.8.8",
+    "porta": "53",
+    "protocolo": "UDP",
+    "acao": "REDIRECT",
+    "descricao": "Redireciona consultas DNS em texto claro para os servidores corporativos seguros.",
+    "ativo": true,
+    "hits": 94200
+  }
+]

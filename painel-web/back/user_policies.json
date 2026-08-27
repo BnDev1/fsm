@@ -1,0 +1,38 @@
+[
+  {
+    "id": "UP-001",
+    "grupo": "Financeiro",
+    "usuarios": 8,
+    "bloquear_redes_sociais": true,
+    "bloquear_jogos": true,
+    "inspecao_tls": true,
+    "modo_rigoroso": true
+  },
+  {
+    "id": "UP-002",
+    "grupo": "Diretoria & Executivos",
+    "usuarios": 4,
+    "bloquear_redes_sociais": false,
+    "bloquear_jogos": true,
+    "inspecao_tls": true,
+    "modo_rigoroso": false
+  },
+  {
+    "id": "UP-003",
+    "grupo": "Desenvolvimento & TI",
+    "usuarios": 12,
+    "bloquear_redes_sociais": false,
+    "bloquear_jogos": false,
+    "inspecao_tls": false,
+    "modo_rigoroso": false
+  },
+  {
+    "id": "UP-004",
+    "grupo": "Comercial & Vendas",
+    "usuarios": 15,
+    "bloquear_redes_sociais": false,
+    "bloquear_jogos": true,
+    "inspecao_tls": true,
+    "modo_rigoroso": true
+  }
+]

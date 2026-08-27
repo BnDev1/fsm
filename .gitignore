@@ -1,0 +1,42 @@
+# Dependencies
+node_modules/
+*/node_modules/
+package-lock.json
+pnpm-lock.yaml
+
+# Python / Virtual Environment
+venv/
+*/venv/
+__pycache__/
+*/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment Variables & Secrets
+.env
+*/.env
+*.env
+*.pem
+*.key
+
+# Build outputs
+dist/
+build/
+.output/
+
+# Cache & Local Data
+regras_cache.json
+*/regras_cache.json
+
+# IDE / Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Figma Make metadata
+.figma/
+*/.figma/

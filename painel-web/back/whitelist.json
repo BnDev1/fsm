@@ -1,0 +1,42 @@
+[
+  {
+    "id": "WL-001",
+    "domain": "sentinel.empresa.com",
+    "tipo": "Domínio Interno",
+    "motivo": "ERP Corporativo",
+    "adicionado_por": "admin@fsm.local",
+    "ativo": true
+  },
+  {
+    "id": "WL-002",
+    "domain": "login.microsoftonline.com",
+    "tipo": "Autenticação",
+    "motivo": "Single Sign-On (SSO)",
+    "adicionado_por": "admin@fsm.local",
+    "ativo": true
+  },
+  {
+    "id": "WL-003",
+    "domain": "firestore.googleapis.com",
+    "tipo": "Infraestrutura",
+    "motivo": "Sincronização Firebase",
+    "adicionado_por": "admin@fsm.local",
+    "ativo": true
+  },
+  {
+    "id": "WL-004",
+    "domain": "apple.com, *.apple.com",
+    "tipo": "Sistema Operacional",
+    "motivo": "Serviços Apple APNs & MDM",
+    "adicionado_por": "admin@fsm.local",
+    "ativo": true
+  },
+  {
+    "id": "WL-005",
+    "domain": "*.google.com, android.googleapis.com",
+    "tipo": "Sistema Operacional",
+    "motivo": "Google Play Services & FCM",
+    "adicionado_por": "admin@fsm.local",
+    "ativo": true
+  }
+]

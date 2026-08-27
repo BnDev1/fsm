@@ -1,0 +1,62 @@
+[
+  {
+    "id": "CR-001",
+    "name": "Bloquear Redes Tor & Anomalias",
+    "src": "ANY",
+    "dst": "ANY",
+    "port": "9001",
+    "protocol": "TCP",
+    "action": "BLOCK",
+    "hits": 3412,
+    "enabled": true,
+    "categoria": "Anonimização"
+  },
+  {
+    "id": "CR-002",
+    "name": "Permitir HTTPS Corporativo",
+    "src": "10.0.0.0/8",
+    "dst": "ANY",
+    "port": "443",
+    "protocol": "TCP",
+    "action": "ALLOW",
+    "hits": 215430,
+    "enabled": true,
+    "categoria": "Navegação"
+  },
+  {
+    "id": "CR-003",
+    "name": "Bloquear SMTP Externo",
+    "src": "ANY",
+    "dst": "10.0.0.0/8",
+    "port": "25",
+    "protocol": "TCP",
+    "action": "BLOCK",
+    "hits": 612,
+    "enabled": true,
+    "categoria": "Spam/Email"
+  },
+  {
+    "id": "CR-004",
+    "name": "Monitorar Acesso SSH",
+    "src": "ANY",
+    "dst": "10.0.1.0/24",
+    "port": "22",
+    "protocol": "TCP",
+    "action": "MONITOR",
+    "hits": 1420,
+    "enabled": true,
+    "categoria": "Administração"
+  },
+  {
+    "id": "CR-005",
+    "name": "Permitir DNS Seguro (DoH/DoT)",
+    "src": "10.0.0.0/8",
+    "dst": "1.1.1.1, 8.8.8.8",
+    "port": "53, 853",
+    "protocol": "UDP/TCP",
+    "action": "ALLOW",
+    "hits": 94310,
+    "enabled": true,
+    "categoria": "DNS"
+  }
+]

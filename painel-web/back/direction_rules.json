@@ -1,0 +1,105 @@
+{
+  "outbound": [
+    {
+      "id": "OUT-001",
+      "name": "Bloquear Botnets C2 & Malwares (Feed URLhaus)",
+      "direcao": "OUTBOUND",
+      "porta": "ANY",
+      "protocolo": "ALL",
+      "acao": "BLOCK",
+      "descricao": "Impede que o dispositivo envie dados ou obedeça comandos de servidores C2.",
+      "ativo": true,
+      "hits": 12840
+    },
+    {
+      "id": "OUT-002",
+      "name": "Bloquear SMTP Externo (Porta 25)",
+      "direcao": "OUTBOUND",
+      "porta": "25",
+      "protocolo": "TCP",
+      "acao": "BLOCK",
+      "descricao": "Impede disparo de SPAM ou exfiltração direta de dados por e-mail não autenticado.",
+      "ativo": true,
+      "hits": 432
+    },
+    {
+      "id": "OUT-003",
+      "name": "Bloquear Telnet & Conexões Não Criptografadas",
+      "direcao": "OUTBOUND",
+      "porta": "23",
+      "protocolo": "TCP",
+      "acao": "BLOCK",
+      "descricao": "Impede saída em protocolos legados inseguros.",
+      "ativo": true,
+      "hits": 120
+    },
+    {
+      "id": "OUT-004",
+      "name": "Bloquear Redes Tor & Anomalias de Saída",
+      "direcao": "OUTBOUND",
+      "porta": "9001, 9050",
+      "protocolo": "TCP",
+      "acao": "BLOCK",
+      "descricao": "Bloqueia tráfego em nós de saída Tor e tunelamentos desconhecidos.",
+      "ativo": true,
+      "hits": 3110
+    },
+    {
+      "id": "OUT-005",
+      "name": "Forçar Resolução DNS Seguro (DoH)",
+      "direcao": "OUTBOUND",
+      "porta": "53",
+      "protocolo": "UDP",
+      "acao": "REDIRECT",
+      "descricao": "Redireciona consultas DNS em texto claro para os servidores seguros corporativos.",
+      "ativo": true,
+      "hits": 89400
+    }
+  ],
+  "inbound": [
+    {
+      "id": "IN-001",
+      "name": "Bloqueio de Varredura de Portas (Port Scan Defense)",
+      "direcao": "INBOUND",
+      "porta": "1-65535",
+      "protocolo": "TCP/UDP",
+      "acao": "DROP",
+      "descricao": "Descarta pacotes de sondagem e reconhecimento em redes Wi-Fi públicas.",
+      "ativo": true,
+      "hits": 2490
+    },
+    {
+      "id": "IN-002",
+      "name": "Bloquear Conexões SSH Entrantes (Porta 22)",
+      "direcao": "INBOUND",
+      "porta": "22",
+      "protocolo": "TCP",
+      "acao": "BLOCK",
+      "descricao": "Impede tentativas de login remoto vindas de agentes externos na mesma rede local.",
+      "ativo": true,
+      "hits": 1420
+    },
+    {
+      "id": "IN-003",
+      "name": "Descartar Broadcast/Multicast Não Solicitado",
+      "direcao": "INBOUND",
+      "porta": "ANY",
+      "protocolo": "UDP",
+      "acao": "DROP",
+      "descricao": "Protege a bateria e evita ataques de saturação de rede (Flooding).",
+      "ativo": true,
+      "hits": 67300
+    },
+    {
+      "id": "IN-004",
+      "name": "Bloquear Requisições ICMP Ping Entrantes",
+      "direcao": "INBOUND",
+      "porta": "ANY",
+      "protocolo": "ICMP",
+      "acao": "DROP",
+      "descricao": "Torna o dispositivo invisível para sondagens ping de atacantes.",
+      "ativo": true,
+      "hits": 5210
+    }
+  ]
+}
